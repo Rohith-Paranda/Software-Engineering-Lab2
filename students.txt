@@ -1,0 +1,17 @@
+Roll	Name	S1	S2	S3	S4	S5	Total	%	Grade
+25MCMI01	R	66(B+)	66(B+)	66(B+)	66(B+)	66(B+)	330	66.00	B+
+25MCMI02	D	44(F)	44(F)	44(F)	44(F)	44(F)	220	44.00	F
+
+Class Average: 55.00
+Highest: 66.00
+Lowest: 44.00
+
+Final Grade Distribution:
+O : 0
+A+ : 0
+A : 0
+B+ : 1
+B : 0
+C : 0
+D : 0
+F : 1
